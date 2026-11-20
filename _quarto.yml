@@ -47,7 +47,7 @@ website:
     right:
       - icon: substack
         text: Subscribe
-        href: https://carlislerainey.substack.com
+        href: https://posts.carlislerainey.com
 
     left:
       - href: index.qmd

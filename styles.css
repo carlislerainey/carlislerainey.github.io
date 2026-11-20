@@ -36,7 +36,7 @@
 /* navbar: Substack "Subscribe" button, just left of the social icons
    on every page. Flatly's outline-light button: white outline at rest,
    filled white with navy text on hover. Colors come from the theme. */
-.navbar .nav-link[href*="substack"] {
+.navbar .nav-link[href*="posts.carlislerainey.com"] {
   color: var(--bs-light);
   border: 1px solid var(--bs-light);
   border-radius: 6px;
@@ -45,14 +45,14 @@
   font-size: 0.9rem;
   white-space: nowrap;
 }
-.navbar .nav-link[href*="substack"]:hover,
-.navbar .nav-link[href*="substack"]:focus {
+.navbar .nav-link[href*="posts.carlislerainey.com"]:hover,
+.navbar .nav-link[href*="posts.carlislerainey.com"]:focus {
   color: var(--bs-primary);
   background-color: var(--bs-light);
 }
 /* collapsed (mobile) menu: keep the button snug, not full width */
 @media (max-width: 991.98px) {
-  .navbar .nav-link[href*="substack"] {
+  .navbar .nav-link[href*="posts.carlislerainey.com"] {
     display: inline-block;
     margin: 0.25rem 0;
   }
