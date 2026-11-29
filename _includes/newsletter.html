@@ -1,0 +1,63 @@
+<!-- Newsletter sign-up: one form, used in three places.
+     - navbar: replaces the YAML "Subscribe" link (which stays as the no-JS fallback);
+       phones get a small "Subscribe" link in the always-visible icon row instead.
+     - top of every blog post (added by _includes/blog-moved.lua)
+     - homepage, under the bio (index.qmd)
+     Each in-page spot is a <div class="nl-slot" data-place="..."> holding a plain
+     link; the script below swaps in the form. The form POSTs to Substack (the same
+     endpoint as Substack's own embed form) and opens Substack in a new tab, so a
+     reader keeps their place here. Styles: _includes/newsletter-style.html. -->
+<template id="nl-template">
+<form class="nl-form" action="https://posts.carlislerainey.com/api/v1/free?nojs=true" method="post" target="_blank" rel="noopener">
+  <label class="visually-hidden">Email address</label>
+  <div class="nl-group">
+    <input class="nl-input" type="email" name="email" placeholder="Your email" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" required>
+    <button class="nl-btn" type="submit">Subscribe<span class="visually-hidden"> to the newsletter (opens Substack in a new tab)</span></button>
+  </div>
+  <input type="hidden" name="source" value="embed">
+  <input type="hidden" name="current_url" value="">
+  <input type="hidden" name="current_referrer" value="">
+  <p class="nl-status" role="status"></p>
+</form>
+</template>
+<script>
+(() => {
+  const t = document.getElementById('nl-template');
+  if (!t || !('content' in t)) return;
+  let n = 0;
+  const make = (place) => {
+    const f = t.content.firstElementChild.cloneNode(true);
+    const id = 'nl-email-' + (++n);
+    f.querySelector('label').htmlFor = id;
+    f.querySelector('.nl-input').id = id;
+    f.querySelector('[name=current_url]').value = location.href;
+    f.querySelector('[name=current_referrer]').value = document.referrer;
+    f.addEventListener('submit', () => setTimeout(() => {
+      f.querySelector('.nl-status').textContent =
+        'Almost done: finish in the Substack tab, then check your email.';
+      f.querySelector('.nl-input').value = '';
+      if (typeof gtag === 'function') gtag('event', 'newsletter_submit', { placement: place });
+    }, 0));
+    return f;
+  };
+
+  // navbar
+  const link = document.querySelector('#navbarCollapse a.nav-link[href^="https://posts.carlislerainey.com/subscribe"]');
+  if (link) {
+    const li = link.closest('li');
+    li.classList.add('nl-nav-item');
+    li.replaceChildren(make('navbar'));
+    const tools = document.querySelector('.quarto-navbar-tools');
+    if (tools) {
+      const pill = document.createElement('a');
+      pill.href = 'https://posts.carlislerainey.com/subscribe';
+      pill.className = 'nl-pill';
+      pill.textContent = 'Subscribe';
+      tools.prepend(pill);
+    }
+  }
+
+  // in-page spots
+  document.querySelectorAll('.nl-slot').forEach((s) => s.replaceChildren(make(s.dataset.place || 'page')));
+})();
+</script>

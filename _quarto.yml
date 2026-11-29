@@ -22,9 +22,6 @@ website:
   open-graph: true
   navbar:
     tools:    
-      - icon: rss
-        href: blog/index.xml
-        text: Blog RSS
       - icon: twitter
         href: https://twitter.com/carlislerainey
         text: Twitter
@@ -47,7 +44,7 @@ website:
     right:
       - icon: substack
         text: Subscribe
-        href: https://posts.carlislerainey.com
+        href: https://posts.carlislerainey.com/subscribe
 
     left:
       - href: index.qmd
@@ -58,7 +55,7 @@ website:
         text: Teaching  
       - href: talks/index.qmd
         text: Talks
-      - href: blog/index.qmd
+      - href: https://posts.carlislerainey.com/
         text: Blog
       
 
@@ -70,6 +67,12 @@ format:
       - assets/academicons/css/academicons.min.css
     toc: true
     canonical-url: true
+    # newsletter sign-up form (navbar, blog posts, homepage); see the files' comments
+    include-in-header: _includes/newsletter-style.html
+    include-after-body: _includes/newsletter.html
+    # "this blog has moved" box at the top of each blog post
+    filters:
+      - _includes/blog-moved.lua
 
 editor: source
 

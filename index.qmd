@@ -27,10 +27,16 @@ toc: false
 :::: {#hero-heading}
 I'm a Professor in the Department of Political Science at Florida State University. I currently serve as the Director of Graduate Studies and as an Associate Editor at *Political Analysis*. My research has appeared in the *American Political Science Review*, the *American Journal of Political Science*, *Political Analysis*, and other peer-reviewed journals. I teach courses in American politics, comparative politics, and political methodology.
 
-**Selected Papers**
-
-- [Power Rules: Practical Advice for Computing Statistical Power](https://osf.io/preprints/osf/5am9q)
-- [Arguing for a Negligible Effect](papers/nme.pdf)
-- The three [topic-sampling](research/topic-sampling/index.qmd) papers
-
 ::::
+
+::: {.nl-box .nl-home}
+[Newsletter]{.nl-eyebrow}
+
+I write a free weekly newsletter on quantitative social science. I write about good social science, methodology, and my favorite papers.
+
+```{=html}
+<div class="nl-slot" data-place="homepage"><a class="nl-fallback" href="https://posts.carlislerainey.com/subscribe">Subscribe on Substack</a></div>
+```
+
+[[Browse the archive](https://posts.carlislerainey.com/archive)]{.nl-note}
+:::

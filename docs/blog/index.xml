@@ -27,6 +27,13 @@
 
 
 
+<div class="nl-box nl-callout" aria-labelledby="nl-moved-title">
+<p class="nl-title" id="nl-moved-title">My blog has moved to Substack.</p>
+<p>I now write on a different platform, so I encourage you to subscribe.</p>
+<div class="nl-slot" data-place="post-top"><a class="nl-fallback" href="https://posts.carlislerainey.com/subscribe">Subscribe on Substack</a></div>
+<p class="nl-after">This post will stay here for now, so read on below.</p>
+</div>
+
 <blockquote class="blockquote">
 <p>“Of course, investigators could not have known how underpowered their research was, as their training had not prepared them to know anything about power, let alone how to use it in research planning. One might think that after 1969, when I published my power handbook that made power analysis as easy as falling off a log, the concepts and methods of power analysis would be taken to the hearts of null hypothesis testers. So one might think. (Stay tuned.)” — <a href="https://users.cla.umn.edu/~nwaller/prelim/cohensofar.pdf">Cohen (1990)</a></p>
 </blockquote>
@@ -95,6 +102,13 @@
 
 
 
+
+<div class="nl-box nl-callout" aria-labelledby="nl-moved-title">
+<p class="nl-title" id="nl-moved-title">My blog has moved to Substack.</p>
+<p>I now write on a different platform, so I encourage you to subscribe.</p>
+<div class="nl-slot" data-place="post-top"><a class="nl-fallback" href="https://posts.carlislerainey.com/subscribe">Subscribe on Substack</a></div>
+<p class="nl-after">This post will stay here for now, so read on below.</p>
+</div>
 
 <p>As you prepare your courses on quantitative methods, consider including a section on <strong>statistical power</strong>.</p>
 <p>Here are five readings I like and often recommend.</p>
@@ -248,6 +262,13 @@
 
 
 
+<div class="nl-box nl-callout" aria-labelledby="nl-moved-title">
+<p class="nl-title" id="nl-moved-title">My blog has moved to Substack.</p>
+<p>I now write on a different platform, so I encourage you to subscribe.</p>
+<div class="nl-slot" data-place="post-top"><a class="nl-fallback" href="https://posts.carlislerainey.com/subscribe">Subscribe on Substack</a></div>
+<p class="nl-after">This post will stay here for now, so read on below.</p>
+</div>
+
 <section id="motivation" class="level2">
 <h2 class="anchored" data-anchor-id="motivation">Motivation</h2>
 <p>This is for <strong>macOS</strong> using the default <strong>zsh</strong> shell (used in macOS Catalina and later).</p>
@@ -298,6 +319,13 @@
 
 
 
+
+<div class="nl-box nl-callout" aria-labelledby="nl-moved-title">
+<p class="nl-title" id="nl-moved-title">My blog has moved to Substack.</p>
+<p>I now write on a different platform, so I encourage you to subscribe.</p>
+<div class="nl-slot" data-place="post-top"><a class="nl-fallback" href="https://posts.carlislerainey.com/subscribe">Subscribe on Substack</a></div>
+<p class="nl-after">This post will stay here for now, so read on below.</p>
+</div>
 
 <p>It’s helpful to think of statistical power as determined by the ratio <img src="https://latex.codecogs.com/png.latex?%5Cfrac%7B%5Ctau%7D%7BSE%7D">, where <img src="https://latex.codecogs.com/png.latex?%5Ctau"> is the treatment effect and SE is the standard error of the estimate.<sup>1</sup></p>
 <div class="no-row-height column-margin column-container"><div id="fn1"><p><sup>1</sup>&nbsp;<span class="citation" data-cites="bloom1995">Bloom (1995)</span> has a really beautiful paper on this idea. It’s one of my favorites. I also have a <a href="https://osf.io/preprints/osf/5am9q">preprint</a> on the topic.</p></div></div><p><a href="https://www.carlislerainey.com/blog/2023-06-12-power-3-rule-of-364/">I like this ratio</a> because it makes two distinct tasks clear:</p>
@@ -544,6 +572,13 @@ Stagnaro, Michael N, James Druckman, Adam J Berinsky, Antonio A Arechar, Robb Wi
 
 
 
+
+<div class="nl-box nl-callout" aria-labelledby="nl-moved-title">
+<p class="nl-title" id="nl-moved-title">My blog has moved to Substack.</p>
+<p>I now write on a different platform, so I encourage you to subscribe.</p>
+<div class="nl-slot" data-place="post-top"><a class="nl-fallback" href="https://posts.carlislerainey.com/subscribe">Subscribe on Substack</a></div>
+<p class="nl-after">This post will stay here for now, so read on below.</p>
+</div>
 
 <hr>
 <div class="callout callout-style-default callout-tip callout-titled">
@@ -1249,6 +1284,13 @@ Robbins, Caroline, Alessandro Brunelli, Jose Casto, Ainsley Coty, Andrew Louis, 
 
 
 
+
+<div class="nl-box nl-callout" aria-labelledby="nl-moved-title">
+<p class="nl-title" id="nl-moved-title">My blog has moved to Substack.</p>
+<p>I now write on a different platform, so I encourage you to subscribe.</p>
+<div class="nl-slot" data-place="post-top"><a class="nl-fallback" href="https://posts.carlislerainey.com/subscribe">Subscribe on Substack</a></div>
+<p class="nl-after">This post will stay here for now, so read on below.</p>
+</div>
 
 <hr>
 <p>We can think of statistical power as determined by the ratio <img src="https://latex.codecogs.com/png.latex?%5Cfrac%7B%5Ctau%7D%7BSE%7D">, where <img src="https://latex.codecogs.com/png.latex?%5Ctau"> is the treatment effect and SE is the standard error of the estimate.<sup>1</sup> To reason about statistical power, one needs to make assumptions or predictions about the treatment effect and the standard error.</p>
@@ -2415,6 +2457,13 @@ Perugini, Marco, Marcello Gallucci, and Giulio Costantini. 2014. <span>“Safegu
 
 
 
+<div class="nl-box nl-callout" aria-labelledby="nl-moved-title">
+<p class="nl-title" id="nl-moved-title">My blog has moved to Substack.</p>
+<p>I now write on a different platform, so I encourage you to subscribe.</p>
+<div class="nl-slot" data-place="post-top"><a class="nl-fallback" href="https://posts.carlislerainey.com/subscribe">Subscribe on Substack</a></div>
+<p class="nl-after">This post will stay here for now, so read on below.</p>
+</div>
+
 <p>In <span class="citation" data-cites="rainey2021">Rainey and McCaskey (2021)</span>, Kelly McCaskey and I offer an accessible and practical (re)introduction to Firth’s penalized maximum likelihood estimator that (1) corrects the small sample bias and (2) reduces the excessive variance of the usual maximum likelihood estimator.</p>
 <p>Below, I bookmark other references that might be helpful.</p>
 <div class="callout callout-style-simple callout-note no-icon">
@@ -2527,6 +2576,13 @@ Zorn, Christopher. 2005. <span>“A Solution to Separation in Binary Response Mo
 
 
 
+
+<div class="nl-box nl-callout" aria-labelledby="nl-moved-title">
+<p class="nl-title" id="nl-moved-title">My blog has moved to Substack.</p>
+<p>I now write on a different platform, so I encourage you to subscribe.</p>
+<div class="nl-slot" data-place="post-top"><a class="nl-fallback" href="https://posts.carlislerainey.com/subscribe">Subscribe on Substack</a></div>
+<p class="nl-after">This post will stay here for now, so read on below.</p>
+</div>
 
 <section id="background-on-arguing-for-a-negligible-effect" class="level2">
 <h2 class="anchored" data-anchor-id="background-on-arguing-for-a-negligible-effect">Background on arguing for a negligible effect</h2>
@@ -3177,6 +3233,13 @@ Rainey, Carlisle. 2014. <span>“Arguing for a Negligible Effect.”</span> <em>
 
 
 
+<div class="nl-box nl-callout" aria-labelledby="nl-moved-title">
+<p class="nl-title" id="nl-moved-title">My blog has moved to Substack.</p>
+<p>I now write on a different platform, so I encourage you to subscribe.</p>
+<div class="nl-slot" data-place="post-top"><a class="nl-fallback" href="https://posts.carlislerainey.com/subscribe">Subscribe on Substack</a></div>
+<p class="nl-after">This post will stay here for now, so read on below.</p>
+</div>
+
 <p>I try to write everyday.<sup>1</sup></p>
 <div class="no-row-height column-margin column-container"><div id="fn1"><p><sup>1</sup>&nbsp;See lots of caveats below!</p></div></div><p>By “writing,” I mean “pushing the paper closest to publication just a little bit closer.” I want to think about the next step on the journey to the published paper and do it. According to this loose definition of writing, it might involve data collection, data analysis, creating slides, or even writing and polishing text. It might involve organization, planning, or learning new skills. It excludes any tasks that aren’t necessary to complete the project.</p>
 <p>By “everyday,” I mean at least every weekday, probably at the same time every day and probably first thing in the morning. For better or worse, academics are evaluated on their research productivity.</p>
@@ -3258,6 +3321,13 @@ Rainey, Carlisle. 2014. <span>“Arguing for a Negligible Effect.”</span> <em>
 
 
 
+
+<div class="nl-box nl-callout" aria-labelledby="nl-moved-title">
+<p class="nl-title" id="nl-moved-title">My blog has moved to Substack.</p>
+<p>I now write on a different platform, so I encourage you to subscribe.</p>
+<div class="nl-slot" data-place="post-top"><a class="nl-fallback" href="https://posts.carlislerainey.com/subscribe">Subscribe on Substack</a></div>
+<p class="nl-after">This post will stay here for now, so read on below.</p>
+</div>
 
 <section id="firths-logit" class="level2">
 <h2 class="anchored" data-anchor-id="firths-logit">Firth’s Logit</h2>
@@ -3636,6 +3706,13 @@ Weisiger, Alex. 2014. <span>“Victory Without Peace: Conquest, Insurgency, and 
 
 
 
+
+<div class="nl-box nl-callout" aria-labelledby="nl-moved-title">
+<p class="nl-title" id="nl-moved-title">My blog has moved to Substack.</p>
+<p>I now write on a different platform, so I encourage you to subscribe.</p>
+<div class="nl-slot" data-place="post-top"><a class="nl-fallback" href="https://posts.carlislerainey.com/subscribe">Subscribe on Substack</a></div>
+<p class="nl-after">This post will stay here for now, so read on below.</p>
+</div>
 
 <div class="callout callout-style-default callout-important callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -7182,6 +7259,13 @@ font-style: inherit;"># fraction above, not below</span></span></code></pre></di
 
 
 
+<div class="nl-box nl-callout" aria-labelledby="nl-moved-title">
+<p class="nl-title" id="nl-moved-title">My blog has moved to Substack.</p>
+<p>I now write on a different platform, so I encourage you to subscribe.</p>
+<div class="nl-slot" data-place="post-top"><a class="nl-fallback" href="https://posts.carlislerainey.com/subscribe">Subscribe on Substack</a></div>
+<p class="nl-after">This post will stay here for now, so read on below.</p>
+</div>
+
 <section id="background" class="level2">
 <h2 class="anchored" data-anchor-id="background">Background</h2>
 <p>When I give students formula for confidence intervals, I find that students don’t have a sharp concept of how those confidence intervals work—even if I explain the <em>components</em> of the formula well.</p>
@@ -8842,6 +8926,13 @@ font-style: inherit;">90</span>)</span></code></pre></div>
 
 
 
+<div class="nl-box nl-callout" aria-labelledby="nl-moved-title">
+<p class="nl-title" id="nl-moved-title">My blog has moved to Substack.</p>
+<p>I now write on a different platform, so I encourage you to subscribe.</p>
+<div class="nl-slot" data-place="post-top"><a class="nl-fallback" href="https://posts.carlislerainey.com/subscribe">Subscribe on Substack</a></div>
+<p class="nl-after">This post will stay here for now, so read on below.</p>
+</div>
+
 <div class="callout callout-style-default callout-important callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -9743,6 +9834,13 @@ Key Takeaway
 
 
 
+
+<div class="nl-box nl-callout" aria-labelledby="nl-moved-title">
+<p class="nl-title" id="nl-moved-title">My blog has moved to Substack.</p>
+<p>I now write on a different platform, so I encourage you to subscribe.</p>
+<div class="nl-slot" data-place="post-top"><a class="nl-fallback" href="https://posts.carlislerainey.com/subscribe">Subscribe on Substack</a></div>
+<p class="nl-after">This post will stay here for now, so read on below.</p>
+</div>
 
 <div class="callout callout-style-default callout-important callout-titled">
 <div class="callout-header d-flex align-content-center">

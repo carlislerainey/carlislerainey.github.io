@@ -113,6 +113,176 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-F57WQLHH67', { 'anonymize_ip': true});
 </script>
+<!-- Styles for the newsletter sign-up (_includes/newsletter.html, the blog
+     callout from _includes/blog-moved.lua, and the homepage box in index.qmd).
+     They live here, in each page's <head>, rather than in styles.css, so a
+     browser holding an older cached styles.css still gets matching styles. -->
+<style>
+/* ---------------------------------------------------------------
+   newsletter sign-up: one form (_includes/newsletter.html) in three
+   places: navbar, top of blog posts, homepage under the bio.
+   Field + button joined into one 6px-radius control. On white pages:
+   white field, navy button. On the navy navbar: translucent field,
+   light button (the old button's hover look). No green with white
+   text (fails contrast); focus rings are navy on white, light on navy.
+   --------------------------------------------------------------- */
+:root {
+  --nl-navy: #2c3e50;
+  --nl-navy-dark: #22303e;
+  --nl-light: #ecf0f1;
+  --nl-text: #212529;
+  --nl-muted: #6c757d;
+  --nl-field-border: #808b96;
+  --nl-tint: #f4f6f8;
+  --nl-danger: #e74c3c;
+}
+
+.nl-form { margin: 0; }
+.nl-group { display: flex; max-width: 24rem; }
+.nl-input,
+.nl-btn { position: relative; height: 2.5rem; font-size: 1rem; }
+.nl-input {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 0 .75rem;
+  color: var(--nl-text);
+  background: #fff;
+  border: 1px solid var(--nl-field-border);
+  border-radius: 6px 0 0 6px;
+}
+.nl-input::placeholder { color: var(--nl-muted); opacity: 1; }
+.nl-btn {
+  flex: none;
+  margin-left: -1px;
+  padding: 0 1rem;
+  font-weight: 700;
+  color: #fff;
+  background: var(--nl-navy);
+  border: 1px solid var(--nl-navy);
+  border-radius: 0 6px 6px 0;
+  cursor: pointer;
+}
+.nl-btn:hover { background: var(--nl-navy-dark); border-color: var(--nl-navy-dark); }
+.nl-input:focus, .nl-btn:focus { outline: none; box-shadow: none; }
+.nl-input:focus-visible,
+.nl-btn:focus-visible { outline: 2px solid var(--nl-navy); outline-offset: 2px; z-index: 1; }
+.nl-input:user-invalid { border-color: var(--nl-danger); }
+.nl-status { margin: .5rem 0 0; font-size: .875rem; color: var(--nl-muted); }
+.nl-status:empty { display: none; }
+/* no-JS fallback inside .nl-slot */
+.nl-fallback {
+  display: inline-block;
+  padding: .45rem 1rem;
+  font-weight: 700;
+  color: #fff;
+  background: var(--nl-navy);
+  border-radius: 6px;
+  text-decoration: none;
+}
+.nl-fallback:hover { color: #fff; background: var(--nl-navy-dark); }
+
+/* top of blog posts: a warm amber notice, louder than the grey homepage
+   box. The background matches the heading of Quarto's warning callout
+   (.callout-warning .callout-header) in this theme. */
+.nl-callout {
+  margin: 0 0 2rem;
+  padding: 1rem 1.25rem;
+  background: #fef5e7;
+  border: 1px solid #f0c27a;
+  border-radius: 6px;
+}
+.nl-callout .nl-title {
+  margin: 0 0 .25rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--nl-navy);
+}
+.nl-callout p { margin: 0 0 .75rem; font-size: .95rem; line-height: 1.5; }
+.nl-callout .nl-form p.nl-status { margin: .5rem 0 0; }
+/* darker than --nl-muted so it keeps 4.5:1 contrast on the amber */
+.nl-callout p.nl-after { margin: .75rem 0 0; font-size: .9rem; color: #5a5f66; }
+
+/* homepage, under the bio: the same subtle grey box as the post callout */
+.nl-home {
+  margin-top: 1.75rem;
+  padding: 1rem 1.25rem;
+  background: var(--nl-tint);
+  border: 1px solid rgba(44, 62, 80, .16);
+  border-radius: 6px;
+}
+.nl-home p { margin: 0 0 .75rem; }
+.nl-home .nl-eyebrow {
+  display: block;
+  margin: 0 0 .35rem;
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--nl-muted);
+}
+.nl-home .nl-note { display: block; margin: .5rem 0 0; font-size: .8rem; color: var(--nl-muted); }
+.nl-home .nl-note a { color: var(--nl-muted); }
+
+/* navbar variant */
+.navbar .nl-nav-item { display: flex; align-items: center; margin-right: .5rem; }
+.navbar .nl-group { max-width: none; }
+.navbar .nl-input,
+.navbar .nl-btn { height: 2rem; font-size: .9rem; }
+.navbar .nl-input {
+  flex: none;
+  width: 10.5rem;
+  padding: 0 .6rem;
+  color: #fff;
+  background: rgba(255, 255, 255, .08);
+  border-color: rgba(236, 240, 241, .55);
+}
+.navbar .nl-input::placeholder { color: rgba(236, 240, 241, .72); }
+.navbar .nl-input:focus-visible { background: rgba(255, 255, 255, .14); }
+.navbar .nl-btn {
+  padding: 0 .75rem;
+  color: var(--nl-navy);
+  background: var(--nl-light);
+  border-color: var(--nl-light);
+}
+.navbar .nl-btn:hover { background: #fff; border-color: #fff; }
+.navbar .nl-input:focus-visible,
+.navbar .nl-btn:focus-visible { outline-color: var(--nl-light); }
+.navbar .nl-input:user-invalid { border-color: #f1948a; }
+.navbar .nl-status { display: none; }
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .navbar .nl-input { width: 8.5rem; }
+}
+/* phones/tablets: the navbar form would sit hidden in the hamburger menu,
+   so show a small Subscribe link in the always-visible icon row instead */
+.nl-pill { display: none; }
+@media (max-width: 991.98px) {
+  .navbar .nl-nav-item { display: none; }
+  .navbar .nl-pill {
+    display: inline-block;
+    margin-right: .5rem;
+    padding: .1rem .55rem;
+    font-size: .85rem;
+    line-height: 1.5;
+    color: var(--nl-light);
+    border: 1px solid var(--nl-light);
+    border-radius: 6px;
+    text-decoration: none;
+  }
+  .navbar .nl-pill:hover { color: var(--nl-navy); background: var(--nl-light); }
+}
+/* touch screens: 44px tap targets in page forms */
+@media (pointer: coarse) {
+  .nl-callout .nl-input, .nl-callout .nl-btn,
+  .nl-home .nl-input, .nl-home .nl-btn { height: 2.75rem; }
+}
+/* very narrow phones: stack field and button */
+@media (max-width: 359.98px) {
+  .nl-group { flex-wrap: wrap; }
+  .nl-input { border-radius: 6px; }
+  .nl-btn { width: 100%; margin: .5rem 0 0; border-radius: 6px; }
+}
+</style>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
@@ -196,20 +366,19 @@ window.Quarto = {
 <span class="menu-text">Talks</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../blog/index.html"> 
+    <a class="nav-link" href="https://posts.carlislerainey.com/"> 
 <span class="menu-text">Blog</span></a>
   </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
-    <a class="nav-link" href="https://posts.carlislerainey.com"> <i class="bi bi-substack" role="img">
+    <a class="nav-link" href="https://posts.carlislerainey.com/subscribe"> <i class="bi bi-substack" role="img">
 </i> 
 <span class="menu-text">Subscribe</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools tools-wide">
-    <a href="../../blog/index.xml" title="Blog RSS" class="quarto-navigation-tool px-1" aria-label="Blog RSS"><i class="bi bi-rss"></i></a>
     <a href="https://twitter.com/carlislerainey" title="Twitter" class="quarto-navigation-tool px-1" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
     <a href="https://bsky.app/profile/carlislerainey.bsky.social" title="Bluesky" class="quarto-navigation-tool px-1" aria-label="Bluesky"><i class="bi bi-bluesky"></i></a>
     <a href="https://sciences.social/@CarlisleRainey" title="Mastodon" class="quarto-navigation-tool px-1" aria-label="Mastodon"><i class="bi bi-mastodon"></i></a>
@@ -274,6 +443,13 @@ window.Quarto = {
 
 </header>
 
+
+<div class="nl-box nl-callout" role="note" aria-labelledby="nl-moved-title">
+<p class="nl-title" id="nl-moved-title">My blog has moved to Substack.</p>
+<p>I now write on a different platform, so I encourage you to subscribe.</p>
+<div class="nl-slot" data-place="post-top"><a class="nl-fallback" href="https://posts.carlislerainey.com/subscribe">Subscribe on Substack</a></div>
+<p class="nl-after">This post will stay here for now, so read on below.</p>
+</div>
 
 <div class="callout callout-style-default callout-important callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -798,6 +974,69 @@ A Paper
 
 
 </main> <!-- /main -->
+<!-- Newsletter sign-up: one form, used in three places.
+     - navbar: replaces the YAML "Subscribe" link (which stays as the no-JS fallback);
+       phones get a small "Subscribe" link in the always-visible icon row instead.
+     - top of every blog post (added by _includes/blog-moved.lua)
+     - homepage, under the bio (index.qmd)
+     Each in-page spot is a <div class="nl-slot" data-place="..."> holding a plain
+     link; the script below swaps in the form. The form POSTs to Substack (the same
+     endpoint as Substack's own embed form) and opens Substack in a new tab, so a
+     reader keeps their place here. Styles: _includes/newsletter-style.html. -->
+<template id="nl-template">
+<form class="nl-form" action="https://posts.carlislerainey.com/api/v1/free?nojs=true" method="post" target="_blank" rel="noopener">
+  <label class="visually-hidden">Email address</label>
+  <div class="nl-group">
+    <input class="nl-input" type="email" name="email" placeholder="Your email" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" required="">
+    <button class="nl-btn" type="submit">Subscribe<span class="visually-hidden"> to the newsletter (opens Substack in a new tab)</span></button>
+  </div>
+  <input type="hidden" name="source" value="embed">
+  <input type="hidden" name="current_url" value="">
+  <input type="hidden" name="current_referrer" value="">
+  <p class="nl-status" role="status"></p>
+</form>
+</template>
+<script>
+(() => {
+  const t = document.getElementById('nl-template');
+  if (!t || !('content' in t)) return;
+  let n = 0;
+  const make = (place) => {
+    const f = t.content.firstElementChild.cloneNode(true);
+    const id = 'nl-email-' + (++n);
+    f.querySelector('label').htmlFor = id;
+    f.querySelector('.nl-input').id = id;
+    f.querySelector('[name=current_url]').value = location.href;
+    f.querySelector('[name=current_referrer]').value = document.referrer;
+    f.addEventListener('submit', () => setTimeout(() => {
+      f.querySelector('.nl-status').textContent =
+        'Almost done: finish in the Substack tab, then check your email.';
+      f.querySelector('.nl-input').value = '';
+      if (typeof gtag === 'function') gtag('event', 'newsletter_submit', { placement: place });
+    }, 0));
+    return f;
+  };
+
+  // navbar
+  const link = document.querySelector('#navbarCollapse a.nav-link[href^="https://posts.carlislerainey.com/subscribe"]');
+  if (link) {
+    const li = link.closest('li');
+    li.classList.add('nl-nav-item');
+    li.replaceChildren(make('navbar'));
+    const tools = document.querySelector('.quarto-navbar-tools');
+    if (tools) {
+      const pill = document.createElement('a');
+      pill.href = 'https://posts.carlislerainey.com/subscribe';
+      pill.className = 'nl-pill';
+      pill.textContent = 'Subscribe';
+      tools.prepend(pill);
+    }
+  }
+
+  // in-page spots
+  document.querySelectorAll('.nl-slot').forEach((s) => s.replaceChildren(make(s.dataset.place || 'page')));
+})();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
   const toggleBodyColorMode = (bsSheetEl) => {
